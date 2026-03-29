@@ -1,0 +1,130 @@
+// Place your key bindings in this file to override the defaults
+[
+  {
+    "key": "shift+enter",
+    "command": "workbench.action.terminal.sendSequence",
+    "when": "terminalFocus",
+    "args": {
+      "text": "\u001b\r",
+    },
+  },
+  {
+    "key": "cmd+ctrl+z",
+    "command": "workbench.action.toggleZenMode",
+    "when": "!isAuxiliaryWindowFocusedContext",
+  },
+
+  // ── EXPLORER TOGGLE ──────────────────────────
+  {
+    "key": "cmd+ctrl+e",
+    "command": "workbench.view.explorer",
+    "when": "!filesExplorerFocus",
+  },
+  {
+    "key": "cmd+ctrl+e",
+    "command": "workbench.action.toggleSidebarVisibility",
+    "when": "filesExplorerFocus && !inputFocus",
+  },
+
+  // ── TERMINAL TOGGLE ──────────────────────────
+  {
+    "key": "cmd+ctrl+t",
+    "command": "workbench.action.terminal.toggleTerminal",
+    "when": "!terminalFocus",
+  },
+  {
+    "key": "cmd+ctrl+t",
+    "command": "workbench.action.terminal.toggleTerminal",
+    "when": "terminalFocus",
+  },
+
+  // ── COPILOT TOGGLE ───────────────────────────
+  {
+    "key": "cmd+ctrl+i",
+    "command": "workbench.action.chat.open",
+    "when": "!auxiliaryBarFocus",
+  },
+  {
+    "key": "cmd+ctrl+i",
+    "command": "workbench.action.toggleAuxiliaryBar",
+    "when": "auxiliaryBarFocus",
+  },
+
+  // ── ESCAPE HATCH (always) ────────────────────
+  {
+    "key": "cmd+ctrl+x",
+    "command": "workbench.action.focusActiveEditorGroup",
+  },
+
+  // 4. EXPLORER FILE OPERATIONS
+  {
+    "key": "n",
+    "command": "explorer.newFile",
+    "when": "filesExplorerFocus && !inputFocus",
+  },
+  {
+    "key": "shift+n",
+    "command": "explorer.newFolder",
+    "when": "filesExplorerFocus && !inputFocus",
+  },
+  {
+    "key": "r",
+    "command": "renameFile",
+    "when": "filesExplorerFocus && !inputFocus",
+  },
+  {
+    "key": "x",
+    "command": "moveFileToTrash",
+    "when": "filesExplorerFocus && !inputFocus && fileExplorerHasFileChild",
+  },
+  // 5. TERMINAL NAVIGATION
+  {
+    "key": "ctrl+shift+n",
+    "command": "workbench.action.terminal.new",
+  },
+  {
+    // Switch to Previous Terminal
+    "key": "cmd+shift+h",
+    "command": "workbench.action.terminal.focusPrevious",
+    "when": "terminalFocus",
+  },
+  {
+    // Switch to Next Terminal
+    "key": "cmd+shift+l",
+    "command": "workbench.action.terminal.focusNext",
+    "when": "terminalFocus",
+  },
+  {
+    "key": "cmd+shift+d",
+    "command": "workbench.action.terminal.split",
+    "when": "terminalFocus",
+  },
+
+  // Split editor navigation — mirrors Vim's H/L for splits
+  {
+    "key": "cmd+ctrl+h",
+    "command": "workbench.action.focusPreviousGroup",
+  },
+  {
+    "key": "cmd+ctrl+l",
+    "command": "workbench.action.focusNextGroup",
+  },
+  // ─────────────────────────────────────────────
+  // AUTOCOMPLETE NAVIGATION
+  // Vim-style j/k in suggestion/intellisense lists.
+  // Lets you stay on home row during completions.
+  // ─────────────────────────────────────────────
+  {
+    "key": "ctrl+j",
+    "command": "selectNextSuggestion",
+    "when": "suggestWidgetMultipleSuggestions && suggestWidgetVisible && textInputFocus",
+  },
+  {
+    "key": "ctrl+k",
+    "command": "selectPrevSuggestion",
+    "when": "suggestWidgetMultipleSuggestions && suggestWidgetVisible && textInputFocus",
+  },
+  // ── PEEK WIDGET FOCUS TOGGLE ─────────────────
+  // didnt found fix for this yet, but this is supposed to toggle focus between peek widget references and the peek widget editor
+
+]
