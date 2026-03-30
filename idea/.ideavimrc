@@ -1,0 +1,123 @@
+" =============================
+" BASIC SETTINGS
+" =============================
+set number
+set relativenumber
+set hlsearch
+set incsearch
+set ignorecase
+set smartcase
+set clipboard=unnamedplus
+set scrolloff=8
+set sidescrolloff=8
+set nowrap
+
+let mapleader=" "
+
+" =============================
+" GENERAL VIM IMPROVEMENTS
+" =============================
+nnoremap Y y$
+nnoremap n nzzzv
+nnoremap N Nzzzv
+nnoremap J mzJ`z
+
+" Better scrolling
+nnoremap <C-d> <C-d>zz
+nnoremap <C-u> <C-u>zz
+
+" =============================
+" FILE & BUFFER NAVIGATION
+" =============================
+nnoremap <S-h> :bprevious<CR>
+nnoremap <S-l> :bnext<CR>
+
+nnoremap <leader>p :action GotoFile<CR>
+nnoremap <leader>f :action Find<CR>
+nnoremap <leader>F :action FindInPath<CR>
+
+" =============================
+" WINDOW MANAGEMENT
+" =============================
+nnoremap <leader>v :vsplit<CR>
+nnoremap <leader>h :split<CR>
+
+nnoremap <leader>w :action CloseActiveTab<CR>
+nnoremap <leader>q :q<CR>
+
+" =============================
+" CODE ACTIONS
+" =============================
+nnoremap <leader>s :w<CR>
+nnoremap <leader>ca :action ShowIntentionActions<CR>
+nnoremap <leader>r :action RenameElement<CR>
+nnoremap <leader>a :action ShowIntentionActions<CR>
+
+nnoremap <leader>= :action ReformatCode<CR>
+
+" =============================
+" SEARCH / CLEAR
+" =============================
+nnoremap <leader>h :nohlsearch<CR>
+
+" =============================
+" DIAGNOSTICS / ERRORS
+" =============================
+nnoremap [d :action GotoPreviousError<CR>
+nnoremap ]d :action GotoNextError<CR>
+
+" =============================
+" CODE NAVIGATION
+" =============================
+nnoremap gd :action GotoDeclaration<CR>
+nnoremap gD :action QuickDefinition<CR>
+nnoremap gr :action FindUsages<CR>
+nnoremap gi :action GotoImplementation<CR>
+
+" =============================
+" TERMINAL
+" =============================
+nnoremap <leader>t :action ActivateTerminalToolWindow<CR>
+
+" =============================
+" AI / INLINE (best-effort)
+" =============================
+nnoremap <leader>i :action InlineCompletion.Show<CR>
+
+" =============================
+" VISUAL MODE
+" =============================
+vnoremap < <gv
+vnoremap > >gv
+
+vnoremap <leader>c :action CommentByLineComment<CR>
+vnoremap <leader>i :action InlineCompletion.Show<CR>
+
+" =============================
+" INSERT MODE
+" =============================
+inoremap jk <Esc>
+inoremap kj <Esc>
+
+" =============================
+" QUICK ACTIONS
+" =============================
+nnoremap <leader>x :action CloseActiveTab<CR>
+nnoremap <leader>e :action RecentFiles<CR>
+nnoremap <leader>b :action Switcher<CR>
+
+" =============================
+" FORMAT + SAVE COMBO
+" =============================
+nnoremap <leader>fs :action ReformatCode<CR>:w<CR>
+
+" =============================
+" COMMENTS
+" =============================
+nnoremap <leader>c :action CommentByLineComment<CR>
+
+" =============================
+" MISC
+" =============================
+set ideajoin
+set idearefactormode=keep
