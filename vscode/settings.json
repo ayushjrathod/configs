@@ -12,7 +12,6 @@
   "editor.tabSize": 2,
   "editor.detectIndentation": true,
   "editor.formatOnType": true,
-  "editor.lineHeight": 1.6,
   "editor.suggestLineHeight": 28,
   "editor.lightbulb.enabled": "on",
   "editor.multiCursorModifier": "ctrlCmd",
@@ -28,6 +27,9 @@
 
   // Font & UI
   "editor.fontFamily": "JetBrains Mono",
+  "editor.fontSize": 13,
+  "editor.lineHeight": 1.6,
+  "editor.letterSpacing": 0,
   // "editor.fontFamily": "Fira Code",
   "editor.linkedEditing": true,
   "editor.fontLigatures": true,
@@ -80,6 +82,7 @@
   "zenMode.fullScreen": true,
   "zenMode.centerLayout": false,
   "zenMode.hideLineNumbers": false,
+  "zenMode.hideStatusBar": false,
 
   // Breadcrumbs
   "breadcrumbs.enabled": false,
@@ -140,7 +143,7 @@
     "/tmp/postman-http-request-pre-request.instructions.md": true,
   },
   "chat.tools.terminal.autoApprove": {
-    "*": true
+    "*": true,
   },
   "docker.extension.dockerEngineAvailabilityPrompt": false,
 
@@ -161,6 +164,7 @@
   "javascript.preferences.organizeImports": {},
   "javascript.updateImportsOnFileMove.enabled": "always",
   "typescript.updateImportsOnFileMove.enabled": "always",
+  
 
   // -----------------------------
   // Vim extension keybindings
@@ -173,7 +177,6 @@
   // Syncs Vim delete/yank with Mac/System clipboard
   "vim.useSystemClipboard": true,
   "editor.lineNumbers": "relative",
-
 
   "vim.normalModeKeyBindingsNonRecursive": [
     // --- FILE & BUFFER NAVIGATION ---
@@ -273,7 +276,7 @@
   "editor.minimap.enabled": false,
   "accessibility.signals.terminalBell": {
     "sound": "off",
-    "announcement": "off"
+    "announcement": "off",
   },
   "github.copilot.chat.anthropic.thinking.budgetTokens": 10000,
   "github.copilot.chat.anthropic.tools.websearch.maxUses": 10,
@@ -287,58 +290,58 @@
   "chat.tools.urls.autoApprove": {
     "https://github.com": {
       "approveRequest": false,
-      "approveResponse": true
+      "approveResponse": true,
     },
     "https://docs.github.com/en/rest/about-the-rest-api/api-versions": {
       "approveRequest": false,
-      "approveResponse": true
+      "approveResponse": true,
     },
     "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/Unity-MCP-Plugin/Assets/root/Editor/Scripts/McpServerManager.cs": {
       "approveRequest": false,
-      "approveResponse": true
+      "approveResponse": true,
     },
     "https://raw.githubusercontent.com": {
       "approveRequest": false,
-      "approveResponse": true
+      "approveResponse": true,
     },
     "https://docs.github.com": {
       "approveRequest": false,
-      "approveResponse": true
+      "approveResponse": true,
     },
-    "https://github.blog": true
+    "https://github.blog": true,
   },
   "terminal.integrated.profiles.osx": {
     "bash": {
       "path": "/bin/bash",
-      "args": [
-        "-l"
-      ]
+      "args": ["-l"],
     },
     "zsh": {
       "path": "zsh",
-      "args": [
-        "-l"
-      ]
+      "args": ["-l"],
     },
     "fish": {
       "path": "fish",
-      "args": [
-        "-l"
-      ]
+      "args": ["-l"],
     },
     "tmux": {
       "path": "tmux",
-      "icon": "terminal-tmux"
+      "icon": "terminal-tmux",
     },
     "pwsh": {
       "path": "pwsh",
-      "icon": "terminal-powershell"
-    }
+      "icon": "terminal-powershell",
+    },
   },
   "chat.viewSessions.orientation": "stacked",
   "notebook.lineNumbers": "on",
   "[java]": {
-    "editor.defaultFormatter": "redhat.java"
+    "editor.defaultFormatter": "redhat.java",
   },
   "jdk.telemetry.enabled": false,
+  "diffEditor.renderSideBySide": false,
+  "claudeCode.preferredLocation": "panel",
+  "java.configuration.runtimes": [],
+  "java.jdt.ls.lombokSupport.enabled": true,
+  "python-envs.terminal.autoActivationType": "off",
 }
+ 
