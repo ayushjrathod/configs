@@ -169,7 +169,7 @@
   "vim.leader": "<Space>",
   "vim.hlsearch": true,
   "window.enableMenuBarMnemonics": false,
-"window.customMenuBarAltFocus": false,
+  "window.customMenuBarAltFocus": false,
 
   // Syncs Vim delete/yank with Mac/System clipboard
   "vim.useSystemClipboard": true,
@@ -362,6 +362,22 @@
       "icon": "terminal-powershell"
     }
   },
+  // Added for Windows parity with the .osx / .linux profile blocks above.
+  // "source" lets VS Code auto-detect the real install path instead of
+  // hardcoding one — safe across machines. Default stays "Git Bash" per
+  // terminal.integrated.defaultProfile.windows above.
+  "terminal.integrated.profiles.windows": {
+    "Git Bash": {
+      "source": "Git Bash"
+    },
+    "PowerShell": {
+      "source": "PowerShell",
+      "icon": "terminal-powershell"
+    },
+    "Command Prompt": {
+      "path": ["${env:windir}\\Sysnative\\cmd.exe", "${env:windir}\\System32\\cmd.exe"],
+      "icon": "terminal-cmd"
+    }
+  },
   "git.ignoreRebaseWarning": true,
 }
- 
