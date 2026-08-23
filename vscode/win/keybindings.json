@@ -1,0 +1,186 @@
+[
+  {
+    "key": "shift+enter",
+    "command": "workbench.action.terminal.sendSequence",
+    "when": "terminalFocus",
+    "args": { "text": "\u001b\r" }
+  },
+  {
+    "key": "ctrl+a",
+    "command": "editor.action.selectAll",
+    "when": "textInputFocus && vim.active"
+  },
+
+  // ── ZEN MODE ─────────────────────────────────
+  {
+    "key": "cmd+ctrl+z",
+    "command": "workbench.action.toggleZenMode",
+    "when": "!isAuxiliaryWindowFocusedContext && isMac"
+  },
+  {
+    "key": "ctrl+alt+z",
+    "command": "workbench.action.toggleZenMode",
+    "when": "!isAuxiliaryWindowFocusedContext && isLinux"
+  },
+
+  // ── EXPLORER TOGGLE ──────────────────────────
+  {
+    "key": "cmd+ctrl+e",
+    "command": "workbench.view.explorer",
+    "when": "!filesExplorerFocus && isMac"
+  },
+  {
+    "key": "ctrl+alt+e",
+    "command": "workbench.view.explorer",
+    "when": "!filesExplorerFocus && isLinux"
+  },
+  {
+    "key": "cmd+ctrl+e",
+    "command": "workbench.action.toggleSidebarVisibility",
+    "when": "filesExplorerFocus && !inputFocus && isMac"
+  },
+  {
+    "key": "ctrl+alt+e",
+    "command": "workbench.action.toggleSidebarVisibility",
+    "when": "filesExplorerFocus && !inputFocus && isLinux"
+  },
+
+  // ── TERMINAL TOGGLE ──────────────────────────
+  {
+    "key": "cmd+ctrl+t",
+    "command": "workbench.action.terminal.toggleTerminal",
+    "when": "isMac"
+  },
+  {
+    "key": "ctrl+alt+t",
+    "command": "workbench.action.terminal.toggleTerminal",
+    "when": "isLinux"
+  },
+
+  // ── COPILOT / CHAT TOGGLE ────────────────────
+  {
+    "key": "cmd+ctrl+i",
+    "command": "workbench.action.chat.open",
+    "when": "!auxiliaryBarFocus && isMac"
+  },
+  {
+    "key": "ctrl+alt+i",
+    "command": "workbench.action.chat.open",
+    "when": "!auxiliaryBarFocus && isLinux"
+  },
+  {
+    "key": "cmd+ctrl+i",
+    "command": "workbench.action.toggleAuxiliaryBar",
+    "when": "auxiliaryBarFocus && isMac"
+  },
+  {
+    "key": "ctrl+alt+i",
+    "command": "workbench.action.toggleAuxiliaryBar",
+    "when": "auxiliaryBarFocus && isLinux"
+  },
+
+  // ── ESCAPE HATCH ─────────────────────────────
+  {
+    "key": "cmd+ctrl+x",
+    "command": "workbench.action.focusActiveEditorGroup",
+    "when": "isMac"
+  },
+  {
+    "key": "ctrl+alt+x",
+    "command": "workbench.action.focusActiveEditorGroup",
+    "when": "isLinux"
+  },
+
+  // ── EXPLORER FILE OPERATIONS ─────────────────
+  // (no cmd usage — already agnostic)
+  {
+    "key": "n",
+    "command": "explorer.newFile",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "shift+n",
+    "command": "explorer.newFolder",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "r",
+    "command": "renameFile",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "x",
+    "command": "moveFileToTrash",
+    "when": "filesExplorerFocus && !inputFocus && fileExplorerHasFileChild"
+  },
+
+  // ── TERMINAL NAVIGATION ──────────────────────
+  {
+    "key": "ctrl+shift+n",
+    "command": "workbench.action.terminal.new"
+  },
+  {
+    "key": "cmd+shift+h",
+    "command": "workbench.action.terminal.focusPrevious",
+    "when": "terminalFocus && isMac"
+  },
+  {
+    "key": "ctrl+shift+h",
+    "command": "workbench.action.terminal.focusPrevious",
+    "when": "terminalFocus && isLinux"
+  },
+  {
+    "key": "cmd+shift+l",
+    "command": "workbench.action.terminal.focusNext",
+    "when": "terminalFocus && isMac"
+  },
+  {
+    "key": "ctrl+shift+l",
+    "command": "workbench.action.terminal.focusNext",
+    "when": "terminalFocus && isLinux"
+  },
+  {
+    "key": "cmd+shift+d",
+    "command": "workbench.action.terminal.split",
+    "when": "terminalFocus && isMac"
+  },
+  {
+    "key": "ctrl+shift+d",
+    "command": "workbench.action.terminal.split",
+    "when": "terminalFocus && isLinux"
+  },
+
+  // ── SPLIT EDITOR NAVIGATION ──────────────────
+  {
+    "key": "cmd+ctrl+h",
+    "command": "workbench.action.focusPreviousGroup",
+    "when": "isMac"
+  },
+  {
+    "key": "ctrl+alt+h",
+    "command": "workbench.action.focusPreviousGroup",
+    "when": "isLinux"
+  },
+  {
+    "key": "cmd+ctrl+l",
+    "command": "workbench.action.focusNextGroup",
+    "when": "isMac"
+  },
+  {
+    "key": "ctrl+alt+l",
+    "command": "workbench.action.focusNextGroup",
+    "when": "isLinux"
+  },
+
+  // ── AUTOCOMPLETE NAVIGATION ──────────────────
+  {
+    "key": "ctrl+j",
+    "command": "selectNextSuggestion",
+    "when": "suggestWidgetMultipleSuggestions && suggestWidgetVisible && textInputFocus"
+  },
+  {
+    "key": "ctrl+k",
+    "command": "selectPrevSuggestion",
+    "when": "suggestWidgetMultipleSuggestions && suggestWidgetVisible && textInputFocus"
+  },
+]
