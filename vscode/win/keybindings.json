@@ -20,7 +20,7 @@
   {
     "key": "ctrl+alt+z",
     "command": "workbench.action.toggleZenMode",
-    "when": "!isAuxiliaryWindowFocusedContext && isLinux"
+    "when": "!isAuxiliaryWindowFocusedContext && (isLinux || isWindows)"
   },
 
   // ── EXPLORER TOGGLE ──────────────────────────
@@ -32,7 +32,7 @@
   {
     "key": "ctrl+alt+e",
     "command": "workbench.view.explorer",
-    "when": "!filesExplorerFocus && isLinux"
+    "when": "!filesExplorerFocus && (isLinux || isWindows)"
   },
   {
     "key": "cmd+ctrl+e",
@@ -42,7 +42,7 @@
   {
     "key": "ctrl+alt+e",
     "command": "workbench.action.toggleSidebarVisibility",
-    "when": "filesExplorerFocus && !inputFocus && isLinux"
+    "when": "filesExplorerFocus && !inputFocus && (isLinux || isWindows)"
   },
 
   // ── TERMINAL TOGGLE ──────────────────────────
@@ -54,7 +54,7 @@
   {
     "key": "ctrl+alt+t",
     "command": "workbench.action.terminal.toggleTerminal",
-    "when": "isLinux"
+    "when": "(isLinux || isWindows)"
   },
 
   // ── COPILOT / CHAT TOGGLE ────────────────────
@@ -66,7 +66,7 @@
   {
     "key": "ctrl+alt+i",
     "command": "workbench.action.chat.open",
-    "when": "!auxiliaryBarFocus && isLinux"
+    "when": "!auxiliaryBarFocus && (isLinux || isWindows)"
   },
   {
     "key": "cmd+ctrl+i",
@@ -76,7 +76,7 @@
   {
     "key": "ctrl+alt+i",
     "command": "workbench.action.toggleAuxiliaryBar",
-    "when": "auxiliaryBarFocus && isLinux"
+    "when": "auxiliaryBarFocus && (isLinux || isWindows)"
   },
 
   // ── ESCAPE HATCH ─────────────────────────────
@@ -88,7 +88,7 @@
   {
     "key": "ctrl+alt+x",
     "command": "workbench.action.focusActiveEditorGroup",
-    "when": "isLinux"
+    "when": "(isLinux || isWindows)"
   },
 
   // ── EXPLORER FILE OPERATIONS ─────────────────
@@ -127,7 +127,7 @@
   {
     "key": "ctrl+shift+h",
     "command": "workbench.action.terminal.focusPrevious",
-    "when": "terminalFocus && isLinux"
+    "when": "terminalFocus && (isLinux || isWindows)"
   },
   {
     "key": "cmd+shift+l",
@@ -137,7 +137,7 @@
   {
     "key": "ctrl+shift+l",
     "command": "workbench.action.terminal.focusNext",
-    "when": "terminalFocus && isLinux"
+    "when": "terminalFocus && (isLinux || isWindows)"
   },
   {
     "key": "cmd+shift+d",
@@ -147,7 +147,7 @@
   {
     "key": "ctrl+shift+d",
     "command": "workbench.action.terminal.split",
-    "when": "terminalFocus && isLinux"
+    "when": "terminalFocus && (isLinux || isWindows)"
   },
 
   // ── SPLIT EDITOR NAVIGATION ──────────────────
@@ -159,7 +159,7 @@
   {
     "key": "ctrl+alt+h",
     "command": "workbench.action.focusPreviousGroup",
-    "when": "isLinux"
+    "when": "(isLinux || isWindows)"
   },
   {
     "key": "cmd+ctrl+l",
@@ -169,7 +169,7 @@
   {
     "key": "ctrl+alt+l",
     "command": "workbench.action.focusNextGroup",
-    "when": "isLinux"
+    "when": "(isLinux || isWindows)"
   },
 
   // ── AUTOCOMPLETE NAVIGATION ──────────────────
