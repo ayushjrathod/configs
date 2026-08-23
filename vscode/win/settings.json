@@ -1,0 +1,367 @@
+{
+  // -----------------------------
+  // Editor: formatting, behavior
+  // -----------------------------
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "never",
+    "source.organizeImports": "never",
+  },
+  "editor.formatOnSave": false,
+  "editor.formatOnPaste": true,
+  "editor.tabSize": 2,
+  "editor.detectIndentation": true,
+  "editor.formatOnType": true,
+  "editor.suggestLineHeight": 28,
+  "editor.lightbulb.enabled": "on",
+  "editor.multiCursorModifier": "ctrlCmd",
+  "editor.renderWhitespace": "boundary",
+  "editor.renderLineHighlight": "all",
+  "editor.renderControlCharacters": true,
+  "editor.cursorBlinking": "solid",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.guides.indentation": false,
+  "editor.glyphMargin": true,
+  "editor.folding": true,
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+
+  // Font & UI
+  "editor.fontFamily": "JetBrains Mono",
+  "editor.fontSize": 13,
+  "editor.lineHeight": 1.6,
+  "editor.letterSpacing": 0,
+  // "editor.fontFamily": "Fira Code",
+  "editor.linkedEditing": true,
+  "editor.fontLigatures": true,
+  "editor.fontWeight": 450,
+  "editor.fontVariations": true,
+
+  // Language-specific formatters
+  "[python]": {
+    "editor.formatOnType": true,
+  },
+  "[go]": {
+    "editor.defaultFormatter": "golang.go",
+  },
+
+  // -----------------------------
+  // Workbench / UI
+  // -----------------------------
+  "workbench.colorTheme": "Best Themes - One Monokai Darker",
+  "workbench.iconTheme": "Monokai Pro (Filter Spectrum) Monochrome Icons",
+  "workbench.editor.autoLockGroups": {
+    "imagePreview.previewEditor": true,
+  },
+  "workbench.editor.pinnedTabSizing": "compact",
+  "workbench.editor.tabSizing": "fit",
+  "workbench.editor.tabActionCloseVisibility": true,
+  "workbench.editor.empty.hint": "hidden",
+  "workbench.editor.customLabels.enabled": true,
+  "workbench.editor.customLabels.patterns": {
+    "**/src/**/index.ts": "${dirname}/${filename}",
+  },
+  "workbench.activityBar.location": "top",
+  "workbench.panel.defaultLocation": "bottom",
+  "workbench.tree.renderIndentGuides": "none",
+  "workbench.list.smoothScrolling": true,
+  "workbench.layoutControl.enabled": true,
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+
+  // Explorer
+  "explorer.autoReveal": true,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmDelete": false,
+  "files.enableTrash": true,
+
+  // Window & Zen mode
+  "window.restoreWindows": "none",
+  "window.titleBarStyle": "custom",
+  "window.customTitleBarVisibility": "windowed",
+  "window.density.editorTabHeight": "compact",
+  "window.commandCenter": false,
+  "zenMode.fullScreen": true,
+  "zenMode.centerLayout": false,
+  "zenMode.hideLineNumbers": false,
+  "zenMode.hideStatusBar": false,
+
+  // Breadcrumbs
+  "breadcrumbs.enabled": false,
+
+  // -----------------------------
+  // Terminal
+  // -----------------------------
+  "terminal.integrated.defaultProfile.linux": "zsh",
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.defaultProfile.osx": "bash",
+  "terminal.integrated.defaultLocation": "view",
+  "terminal.integrated.shellIntegration.enabled": true,
+  "terminal.explorerKind": "integrated",
+  "terminal.integrated.fontFamily": "JetBrains Mono",
+  "terminal.integrated.fontSize": 13,
+  "terminal.integrated.lineHeight": 0.5,
+  "terminal.integrated.tabs.location": "left",
+  "terminal.integrated.env.osx": {
+    "FIG_NEW_SESSION": "1",
+    "CW_NEW_SESSION": "1",
+  },
+  "terminal.external.osxExec": "",
+
+  // -----------------------------
+  // Git & SCM
+  // -----------------------------
+  "git.enableSmartCommit": true,
+  "git.autofetch": true,
+  "git.openRepositoryInParentFolders": "never",
+  "git.confirmSync": false,
+  "scm.diffDecorations": "none",
+  "scm.inputFontSize": 14,
+
+  // -----------------------------
+  // Extensions & Chat / Copilot
+  // -----------------------------
+  "extensions.ignoreRecommendations": true,
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": true,
+    "markdown": true,
+    "scminput": true,
+    "typescriptreact": true,
+    "typescript": true,
+    "cpp": false,
+    "dotenv": false
+  },
+  "github.copilot.chat.terminalChatLocation": "terminal",
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "chat.agent.enabled": true,
+  "chat.agent.maxRequests": 1000,
+  "chat.mcp.serverSampling": {},
+  "chat.instructionsFilesLocations": {
+    ".github/instructions": true,
+  },
+  "chat.tools.terminal.autoApprove": {
+    "*": true,
+  },
+  "docker.extension.dockerEngineAvailabilityPrompt": false,
+
+  // -----------------------------
+  // Files, Updates, Telemetry
+  // -----------------------------
+  "files.autoSave": "onWindowChange",
+  "files.insertFinalNewline": true,
+  "security.workspace.trust.untrustedFiles": "newWindow",
+  "update.mode": "manual",
+  "settingsSync.ignoredSettings": [],
+  "telemetry.telemetryLevel": "all",
+
+  // -----------------------------
+  // Formatting / Preferences
+  // -----------------------------
+  "prettier.printWidth": 120,
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+  "js/ts.preferences.organizeImports": {},
+  "python-envs.alwaysUseUv": true,
+
+  // -----------------------------
+  // Vim extension keybindings
+  // -----------------------------
+  "vim.useCtrlKeys": true,
+  "vim.useShiftKeys": true,
+  "vim.leader": "<Space>",
+  "vim.hlsearch": true,
+  "window.enableMenuBarMnemonics": false,
+"window.customMenuBarAltFocus": false,
+
+  // Syncs Vim delete/yank with Mac/System clipboard
+  "vim.useSystemClipboard": true,
+  "editor.lineNumbers": "relative",
+
+  "vim.normalModeKeyBindingsNonRecursive": [
+    // --- FILE & BUFFER NAVIGATION ---
+    { "before": ["<C-c>"], "commands": ["editor.action.clipboardCopyAction"] },
+    { "before": ["<C-v>"], "commands": ["editor.action.clipboardPasteAction"] },
+
+    // Switch to the previous file/tab (Shift + h)
+    { "before": ["<S-h>"], "commands": [":bprevious"] },
+
+    // Switch to the next file/tab (Shift + l)
+    { "before": ["<S-l>"], "commands": [":bnext"] },
+    // Quick Open / Search for file by name (<space> + p)
+    { "before": ["<leader>", "p"], "commands": ["workbench.action.quickOpen"] },
+
+    // Find text inside all file in project (<space> + f)
+    { "before": ["<leader>", "f"], "commands": ["actions.find"] },
+    { "before": ["<leader>", "F"], "commands": ["workbench.action.findInFiles"] },
+
+    // --- CODE EDITING & ACTIONS ---
+
+    // Save the current file (<space> + s)
+    { "before": ["<leader>", "s"], "commands": ["workbench.action.files.save"] },
+
+    // Format the document/Prettify (<space> + p)
+    // { "before": ["<leader>", "xx"], "commands": ["editor.action.formatDocument"] },
+
+    // Apply "Quick Fix" (the lightbulb menu) (<space> + c + a)
+    { "before": ["<leader>", "c", "a"], "commands": ["editor.action.quickFix"] },
+
+    // Rename the symbol/variable under cursor (<space> + r)
+    { "before": ["<leader>", "r"], "commands": ["editor.action.rename"] },
+
+    // Clear search highlighting (<space> + h)
+    { "before": ["<leader>", "h"], "commands": [":nohl"] },
+
+    // Show hover documentation (Standard Vim 'K')
+    // { "before": ["K"], "commands": ["editor.action.showHover"] },
+
+    // --- DIAGNOSTICS & ERRORS ---
+
+    // Jump to previous error/red squiggly ([ + d)
+    { "before": ["[", "d"], "commands": ["editor.action.marker.prev"] },
+
+    // Jump to next error/red squiggly (] + d)
+    { "before": ["]", "d"], "commands": ["editor.action.marker.next"] },
+
+    // --- TERMINAL ---
+
+    // Open or Close the Terminal panel (<space> + t)
+    // { "before": ["<leader>", "t"], "commands": ["workbench.action.terminal.toggleTerminal"] },
+
+    // --- COPILOT / AI ---
+
+    // Open Copilot Inline Chat to generate/edit code (<space> + i)
+    { "before": ["<leader>", "i"], "commands": ["inlineChat.start"] },
+
+    // Open the Copilot Sidebar Chat (<space> + q)
+    // { "before": ["<leader>", "q"], "commands": ["workbench.action.chat.open"] },
+
+    // --- CODE NAVIGATION ---
+
+    // Go to Definition (g + d)
+    { "before": ["g", "d"], "commands": ["editor.action.revealDefinition"] },
+    // Peek Definition (g + D)
+    { "before": ["g", "D"], "commands": ["editor.action.peekDefinition"] },
+
+    // Find all References (g + r)
+    { "before": ["g", "r"], "commands": ["editor.action.goToReferences"] },
+  ],
+
+  "vim.visualModeKeyBindings": [
+    // Indent selection left (<)
+    { "before": ["<"], "commands": ["editor.action.outdentLines"] },
+
+    // Indent selection right (>)
+    { "before": [">"], "commands": ["editor.action.indentLines"] },
+    // Comment out selected lines (<space> + c)
+    { "before": ["<leader>", "c"], "commands": ["editor.action.commentLine"] },
+
+    // Open Copilot Inline Chat on selection (<space> + i)
+    { "before": ["<leader>", "i"], "commands": ["inlineChat.start"] },
+  ],
+  "jupyter.askForKernelRestart": false,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "liveServer.settings.donotVerifyTags": true,
+
+  "go.toolsManagement.autoUpdate": true,
+
+  // Misc
+  "symbols.hidesExplorerArrows": false,
+  "markdown.preview.fontSize": 12,
+  "vscode_custom_css.imports": [],
+  "workbench.productIconTheme": "a-file-icon-vscode-product-icon-theme",
+  "files.exclude": {
+    "**/__pycache__": true,
+  },
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+  "editor.minimap.enabled": false,
+  "accessibility.signals.terminalBell": {
+    "sound": "off",
+    "announcement": "off",
+  },
+  "github.copilot.chat.anthropic.thinking.budgetTokens": 10000,
+  "github.copilot.chat.anthropic.tools.websearch.maxUses": 10,
+  "github.copilot.chat.codesearch.enabled": true,
+  "github.copilot.chat.completionsFetcher": "electron-fetch",
+  "github.copilot.chat.githubMcpServer.enabled": true,
+  "python.analysis.aiHoverSummaries": true,
+  "github.copilot.chat.notebook.enhancedNextEditSuggestions.enabled": true,
+  "github.copilot.chat.tools.memory.enabled": true,
+  "prisma.hidePrisma6Prompts": true,
+  "chat.tools.urls.autoApprove": {
+    "https://github.com": {
+      "approveRequest": false,
+      "approveResponse": true,
+    },
+    "https://docs.github.com/en/rest/about-the-rest-api/api-versions": {
+      "approveRequest": false,
+      "approveResponse": true,
+    },
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/Unity-MCP-Plugin/Assets/root/Editor/Scripts/McpServerManager.cs": {
+      "approveRequest": false,
+      "approveResponse": true,
+    },
+    "https://raw.githubusercontent.com": {
+      "approveRequest": false,
+      "approveResponse": true,
+    },
+    "https://docs.github.com": {
+      "approveRequest": false,
+      "approveResponse": true,
+    },
+    "https://github.blog": true,
+  },
+  "terminal.integrated.profiles.osx": {
+    "bash": {
+      "path": "/bin/bash",
+      "args": ["-l"],
+    },
+    "zsh": {
+      "path": "zsh",
+      "args": ["-l"],
+    },
+    "fish": {
+      "path": "fish",
+      "args": ["-l"],
+    },
+    "tmux": {
+      "path": "tmux",
+      "icon": "terminal-tmux",
+    },
+    "pwsh": {
+      "path": "pwsh",
+      "icon": "terminal-powershell",
+    },
+  },
+  "notebook.lineNumbers": "on",
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java",
+  },
+  "jdk.telemetry.enabled": false,
+  "diffEditor.renderSideBySide": false,
+  "claudeCode.preferredLocation": "panel",
+  "java.configuration.runtimes": [],
+  "java.jdt.ls.lombokSupport.enabled": true,
+  "python-envs.terminal.autoActivationType": "off",
+  "chat.viewSessions.orientation": "stacked",
+  "terminal.integrated.profiles.linux": {
+    "bash": {
+      "path": "bash",
+      "icon": "terminal-bash"
+    },
+    "zsh": {
+      "path": "/usr/bin/zsh"
+    },
+    "fish": {
+      "path": "fish"
+    },
+    "tmux": {
+      "path": "tmux",
+      "icon": "terminal-tmux"
+    },
+    "pwsh": {
+      "path": "pwsh",
+      "icon": "terminal-powershell"
+    }
+  },
+  "git.ignoreRebaseWarning": true,
+}
+ 
